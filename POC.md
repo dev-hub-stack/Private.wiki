@@ -50,7 +50,7 @@ Given the POC’s scope, I’ll focus on implementing the login screen, dashboar
 - **Success Criteria (Unchanged):**
   - The POC allows a project manager to create a project, invite a team, submit ideas, collect consumer feedback, and view AI-generated insights and ideas.
   - The frontend visually aligns with the client-provided design (layout, color scheme, typography).
-  - The client (Abbas Arslan) can interact with the POC and provide feedback by May 15, 2025.
+ 
 - **Timeline:** Day 1 (April 1, 2025)
 - **Cost:** $0 (planning phase)
 - **Team:** Product Manager to define scope, Business Analyst to document requirements.
@@ -74,7 +74,7 @@ Given the POC’s scope, I’ll focus on implementing the login screen, dashboar
     - Use static layouts instead of modals (e.g., project creation directly on the dashboard page).
     - Omit animations and complex interactions (e.g., drag-and-drop for ideas).
 - **Timeline:** Week 1 (April 1–April 3, 2025)
-- **Cost:** $250 (freelancer at $25/hour for 10 hours)
+- **Cost:** $250 (Developer at $25/hour for 10 hours)
 - **Team:** UI/UX Developer to review the design, Business Analyst to document requirements.
 
 ---
@@ -518,7 +518,7 @@ Given the POC’s scope, I’ll focus on implementing the login screen, dashboar
     - Login, project creation, idea submission, consumer feedback, AI document analysis, and idea generation.
     - Verify that the UI matches the client-provided design (e.g., colors, typography, layout).
   - Conduct a demo with the AI CMO team:
-    - Share the Vercel URL with Abbas Arslan (Abbas@aicmo.ing).
+    - Share the Vercel URL with client
     - Walk through the POC via WhatsApp/email, highlighting how the design has been implemented.
   - Gather feedback on both functionality and design alignment, and make minor adjustments (e.g., UI tweaks, bug fixes).
 - **Timeline:** Week 6 (May 6–May 12, 2025)
