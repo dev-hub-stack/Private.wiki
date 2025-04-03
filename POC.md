@@ -98,7 +98,7 @@ Given the POC’s scope, I’ll focus on implementing the login screen, dashboar
     - Responses automatically create tasks in the “Consumer Feedback” List.
   - Invite the development team to the ClickUp Space (5 users: Product Manager, Business Analyst, Frontend Developer, Full-stack Developer, QA Engineer).
 - **Timeline:** Week 1 (April 1–April 4, 2025, overlapping with design review)
-- **Cost:** $120 (ClickUp Business Plan for 2 months, 5 users) + $250 (freelancer at $25/hour for 10 hours to configure)
+- **Cost:** $120 (ClickUp Business Plan for 2 months, 5 users) + $250 (full-stack at $25/hour for 10 hours to configure)
 - **Team:** Business Analyst to configure ClickUp, Product Manager to oversee setup.
 
 ---
