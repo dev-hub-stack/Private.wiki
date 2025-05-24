@@ -687,11 +687,92 @@ flowchart TD
     AD --> AE[Apply Permission Changes]
 ```
 
-## Conversation About Sources
+## Fleetbase B2B and B2C Support
+Yes, Fleetbase supports both B2B (Business-to-Business) and B2C (Business-to-Consumer) logistics models through its modular architecture and flexible extensions.
+### B2B Support
+Fleetbase's B2B capabilities focus on:
+**Enterprise-level Logistics Management**: The core platform handles complex logistics operations between businesses, including fleet management, vendor integrations, and order processing workflows.
+**API & Webhook Management**: Robust API infrastructure allows businesses to integrate Fleetbase with their existing systems and create custom workflows.
+**Role-based Access Control**: The platform's comprehensive user permissions and role management system supports organizational hierarchies typical in B2B relationships.
+**Multi-entity Management**: The database schema shows relationships between companies, vendors, fleets, and drivers, enabling management of complex B2B logistics networks.
+### B2C Support
+For B2C logistics, Fleetbase offers:
+**Storefront Application**: A dedicated customer-facing mobile app for end consumers to place orders directly, browse products, and track deliveries.
+**Consumer-facing Features**: The codebase includes components for customer accounts, order tracking, payment processing, and reviews.
+**Last-mile Delivery**: The Navigator app provides driver tracking functionality that can be exposed to end customers for real-time delivery updates.
+## Onboarding Processes
+### B2B Onboarding Process
+The B2B onboarding flow typically involves:
+**Organization Setup**:
+Creating a company account with organizational details
+Email verification of the admin account
+Setting up roles and permissions for team members
+**Configuration**:
+Defining service areas/zones
+Setting up vehicle and driver management
+Configuring order processing workflows
+**Integration**:
+Generating API credentials
+Setting up webhooks for integration with existing systems
+Configuring vendor integrations if needed
+**Team Onboarding**:
+Inviting team members via email
+Assigning appropriate roles and permissions
+Training on platform usage
+### B2C Onboarding Process
+For B2C operations, the process typically involves:
+**Business Setup**:
+Creating a company account with business details
+Setting up storefront configurations
+Configuring payment gateways
+**Product/Service Configuration**:
+Creating service offerings or products
+Setting pricing and availability
+Configuring delivery options
+**Customer-facing App Setup**:
+Customizing the Storefront App with branding
+Setting up customer registration flows
+Configuring payment methods for customers
+**Driver Network**:
+Setting up the Navigator App for drivers
+Configuring driver onboarding processes
+Setting up real-time tracking for customers
+## Technical Implementation
+The Fleetbase system handles this dual-model approach through:
+**Modular Architecture**: The core platform handles common functionality, while extensions like Storefront handle B2C-specific features.
+**Flexible Data Model**: The database schema supports both direct customer relationships (B2C) and complex business relationships (B2B).
+**API-first Design**: All functionality is accessible via APIs, allowing for custom integrations regardless of business model.
+**Role-based Access**: The permissions system accommodates both simple B2C roles and complex B2B organizational structures.
+Both onboarding processes use the same core platform but focus on different aspects of the system depending on the business model being implemented. The initial onboarding screens are the same, but the subsequent configuration steps and extension usage differ based on whether the organization is primarily focused on B2B or B2C logistics operations.
 
-**User**: These flows you got from code analysis right?
 
-**Response**: Yes, I derived all these flows from analyzing the Fleetbase codebase. The diagrams are based on:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Make a note of something
+
+
+
+
+
+
+
+
+
+
+
+I derived all these flows from analyzing the Fleetbase codebase. The diagrams are based on:
 
 1. Database schema relationships visible in `database.mmd` which shows how different entities connect (like users, orders, fleets, vehicles, etc.)
 
