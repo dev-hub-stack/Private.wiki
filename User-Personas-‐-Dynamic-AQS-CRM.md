@@ -196,7 +196,7 @@ graph TB
 **Count:** Unknown (varies by region)  
 **Role:** External sales partner with county exclusivity - NOT an employee
 
-**Key Insight from Dan:**
+**Key Insight from Meeting:**
 > *"Job leads don't often come from marketing, websites or RSMs. They almost always come from manufacturer reps. It is the rep's job to know ALL of the projects in their territory and pitch our products. Their job is to bring us leads."*
 
 > *"If we get a trade show lead in their territory, shame on the rep for not bringing us the lead. If it happens often, they are probably not the right rep for us."*
@@ -241,7 +241,7 @@ graph TB
 **Count:** 1000+ users  
 **Role:** HVAC dealer ordering products (Residential side)
 
-**Key Insight from Dan:**
+**Key Insight from Meeting:**
 > *"Shopify handles 60% of our residential sales, which means almost 50% of our total company-wide sales. It's a B2C platform that we've done our best to make work for our B2B customers. But it's not great."*
 
 **Goals:**
